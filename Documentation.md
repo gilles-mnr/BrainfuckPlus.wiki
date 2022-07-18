@@ -1,4 +1,3 @@
-# Documentation
 
 Hi, if you are reading this, you want to learn how to use FuckBrainFuck.
 
